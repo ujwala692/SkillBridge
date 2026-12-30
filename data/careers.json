@@ -1,0 +1,110 @@
+{
+  "Full Stack Developer": [
+    {
+      "name": "HTML",
+      "level": 3,
+      "priority": "Medium",
+      "resource": "https://developer.mozilla.org/en-US/docs/Web/HTML"
+    },
+    {
+      "name": "CSS",
+      "level": 3,
+      "priority": "Medium",
+      "resource": "https://developer.mozilla.org/en-US/docs/Web/CSS"
+    },
+    {
+      "name": "JavaScript",
+      "level": 3,
+      "priority": "High",
+      "resource": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+    },
+    {
+      "name": "Python",
+      "level": 2,
+      "priority": "High",
+      "resource": "https://docs.python.org/3/tutorial/"
+    },
+    {
+      "name": "SQL",
+      "level": 2,
+      "priority": "High",
+      "resource": "https://sqlbolt.com/"
+    },
+    {
+      "name": "Git",
+      "level": 2,
+      "priority": "Low",
+      "resource": "https://git-scm.com/book"
+    }
+  ],
+  "AI/ML Engineer": [
+    {
+      "name": "Python",
+      "level": 3,
+      "priority": "High",
+      "resource": "https://docs.python.org/3/tutorial/"
+    },
+    {
+      "name": "Statistics",
+      "level": 2,
+      "priority": "High",
+      "resource": "https://www.khanacademy.org/math/statistics-probability"
+    },
+    {
+      "name": "Machine Learning",
+      "level": 3,
+      "priority": "High",
+      "resource": "https://developers.google.com/machine-learning/crash-course"
+    },
+    {
+      "name": "Deep Learning",
+      "level": 2,
+      "priority": "Medium",
+      "resource": "https://www.deeplearning.ai/"
+    },
+    {
+      "name": "SQL",
+      "level": 2,
+      "priority": "Medium",
+      "resource": "https://sqlbolt.com/"
+    },
+    {
+      "name": "Git",
+      "level": 2,
+      "priority": "Low",
+      "resource": "https://git-scm.com/book"
+    }
+  ],
+  "Data Analyst": [
+    {
+      "name": "SQL",
+      "level": 3,
+      "priority": "High",
+      "resource": "https://sqlbolt.com/"
+    },
+    {
+      "name": "Excel",
+      "level": 3,
+      "priority": "High",
+      "resource": "https://support.microsoft.com/excel"
+    },
+    {
+      "name": "Statistics",
+      "level": 2,
+      "priority": "High",
+      "resource": "https://www.khanacademy.org/math/statistics-probability"
+    },
+    {
+      "name": "Python",
+      "level": 2,
+      "priority": "Medium",
+      "resource": "https://docs.python.org/3/tutorial/"
+    },
+    {
+      "name": "Data Visualization",
+      "level": 2,
+      "priority": "Medium",
+      "resource": "https://www.kaggle.com/learn/data-visualization"
+    }
+  ]
+}

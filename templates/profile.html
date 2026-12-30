@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Profile | SkillBridge{% endblock %}
+{% block content %}
+<section id="profile" class="card"><h2>Your profile</h2>
+<label>Name <input id="name" maxlength="60"></label>
+<label>Target career <select id="career"></select></label>
+<label>Learning hours per week <input id="hours" type="number" min="1" max="80" value="10"></label>
+<p>Tap a skill to cycle through its level.</p><div id="chips"></div>
+<button id="analyze" type="button">Analyze skills</button><p id="status" role="status"></p></section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/profile.js') }}"></script>
+{% endblock %}

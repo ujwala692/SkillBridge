@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Home | SkillBridge{% endblock %}
+{% block content %}
+<header><h1>See what stands between you and your dream job</h1>
+<p>Compare your skills with a career, get a readiness score and a weekly plan.</p>
+<p><a href="{{ url_for('profile_page') }}">Create your profile</a></p>
+<button id="demo" type="button">Try the demo student</button></header>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/home.js') }}"></script>
+{% endblock %}

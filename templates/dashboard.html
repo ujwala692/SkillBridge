@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Dashboard | SkillBridge{% endblock %}
+{% block content %}
+<p id="status" role="status"></p>
+<p id="empty" hidden>No profile yet. <a href="{{ url_for('profile_page') }}">Create your profile</a> to see your dashboard.</p>
+<div id="dashboard" hidden>
+<section class="card"><h2>Career readiness</h2><div id="ring"><span id="score"></span></div><p id="estimate"></p>
+<div id="gaps"></div><div class="chart"><canvas id="radar" aria-label="Current and required skill levels"></canvas></div></section>
+<section class="card"><h2>What if you learned…</h2><div id="sim"></div><p id="simResult">Select a skill to see your projected score.</p></section>
+<section class="card"><h2>Your roadmap</h2><p id="source"></p><progress id="progress" value="0" max="1"></progress><span id="done"></span><ol id="roadmap"></ol></section>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}
